@@ -109,6 +109,8 @@ jar {
 }
 
 processResources {
+    // Les fichiers du mod (fabric.mod.json, mods.toml...) sont en UTF-8, quel que soit le système qui compile
+    filteringCharset = 'UTF-8'
     var expandProps = [
             'version'                      : version,
             'group'                        : project.group, //Else we target the task's group.

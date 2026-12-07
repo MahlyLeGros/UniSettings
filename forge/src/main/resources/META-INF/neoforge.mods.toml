@@ -10,6 +10,7 @@ version="${version}"
 displayName="${mod_name}"
 authors="${mod_author}"
 description='''${description}'''
+logoFile="assets/${mod_id}/icon.png"
 # Le mod ne concerne que le client : un serveur peut l'avoir ou pas, ça ne change rien.
 displayTest="IGNORE_ALL_VERSION"
 
